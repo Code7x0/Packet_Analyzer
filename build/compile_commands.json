@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/aetherblade/Downloads/Packet_analyzer-main/build",
+  "command": "/usr/bin/c++  -I/home/aetherblade/Downloads/Packet_analyzer-main/include -std=gnu++17 -o CMakeFiles/packet_analyzer.dir/src/main.cpp.o -c /home/aetherblade/Downloads/Packet_analyzer-main/src/main.cpp",
+  "file": "/home/aetherblade/Downloads/Packet_analyzer-main/src/main.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/aetherblade/Downloads/Packet_analyzer-main/build",
+  "command": "/usr/bin/c++  -I/home/aetherblade/Downloads/Packet_analyzer-main/include -std=gnu++17 -o CMakeFiles/packet_analyzer.dir/src/pcap_reader.cpp.o -c /home/aetherblade/Downloads/Packet_analyzer-main/src/pcap_reader.cpp",
+  "file": "/home/aetherblade/Downloads/Packet_analyzer-main/src/pcap_reader.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/pcap_reader.cpp.o"
+},
+{
+  "directory": "/home/aetherblade/Downloads/Packet_analyzer-main/build",
+  "command": "/usr/bin/c++  -I/home/aetherblade/Downloads/Packet_analyzer-main/include -std=gnu++17 -o CMakeFiles/packet_analyzer.dir/src/packet_parser.cpp.o -c /home/aetherblade/Downloads/Packet_analyzer-main/src/packet_parser.cpp",
+  "file": "/home/aetherblade/Downloads/Packet_analyzer-main/src/packet_parser.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/packet_parser.cpp.o"
+}
+]
